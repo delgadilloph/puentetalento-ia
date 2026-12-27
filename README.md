@@ -1,4 +1,4 @@
-# PuenteTalento IA: Conectando habilidades reales con oportunidades laborales sin sesgos
+# PuenteTalento IA: Empleabilidad sin sesgos
 
 Proyecto del curso de Desarrollo de IA
 
