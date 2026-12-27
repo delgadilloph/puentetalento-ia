@@ -1,0 +1,34 @@
+{
+  "candidatos": [
+    {
+      "id": "CAN-001",
+      "relato": "Hola, tengo 52 años, mi correo es ejemplo@correo.com. Llevo 8 años ayudando en la tienda de mi familia llevando las cuentas, controlando el stock de mercadería, haciendo pedidos a proveedores y atendiendo clientes en el mostrador."
+    },
+    {
+      "id": "CAN-002",
+      "relato": "Tengo 21 años y aún no tengo título universitario. Fui encargado de organizar turnos de voluntarios en mi barrio, manejo Excel y WhatsApp Business para ventas, y resuelvo averías e imprevistos técnicos básicos."
+    }
+  ],
+  "ofertas": [
+    {
+      "puesto": "Asistente de Administración y Stock",
+      "pais": "Paraguay",
+      "habilidades_requeridas": [
+        "contabilidad_basica",
+        "gestion_inventario",
+        "atencion_cliente",
+        "ofimatica_digital"
+      ]
+    },
+    {
+      "puesto": "Coordinador/a de Atención al Cliente y Soporte",
+      "pais": "España",
+      "habilidades_requeridas": [
+        "atencion_cliente",
+        "liderazgo_coordinacion",
+        "ofimatica_digital",
+        "resolucion_problemas"
+      ]
+    }
+  ]
+}
