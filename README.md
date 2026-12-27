@@ -2,7 +2,7 @@
 
 Proyecto del curso de Desarrollo de IA
 
-## Resumen
+## Summary
 PuenteTalento IA es una plataforma basada en inteligencia artificial que transforma la experiencia informal y cotidiana en perfiles profesionales de habilidades verificables, conectando a personas subempleadas en Paraguay y España con empresas mediante selección sin sesgos de edad, género o titulación.
 
 ## Antecedentes
